@@ -1,0 +1,47 @@
+{
+ "repo": "15000-ocean-apis-for-agents-by-agentpopulation",
+ "title": "Ocean and marine API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 15503,
+ "unique_urls": 15503,
+ "services": 1688,
+ "formats": {
+  "xml": 963,
+  "json": 13372,
+  "csv": 168,
+  "geojson": 1000
+ },
+ "categories": {
+  "Government & Open Data": 5139,
+  "Navigation & Geo/Maps": 4391,
+  "Hydrology & Oceans": 3360,
+  "Environment": 1038,
+  "Transport & Mobility": 531,
+  "Science": 401,
+  "Statistics & Economy": 151,
+  "Hazards": 137,
+  "Maritime": 129,
+  "Weather & Climate": 113,
+  "Energy": 90,
+  "Aviation": 19,
+  "Health": 4
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `ocean, marine, sea, seabed, bathymetry`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Ocean_and_marine_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 15503
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
